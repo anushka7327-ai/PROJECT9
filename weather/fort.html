@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .carousel{
+            border: 3px solid rgb(49, 55, 49);
+            display: flex;
+            width: 90%;
+            overflow-x: auto;
+            gap: 0.1em;
+            margin: 100px auto;
+            
+        }
+        .group{
+            display: flex;
+            gap: 0.1em;
+            align-items: center;
+            justify-items: center;
+            animation: spin 0s infinite linear;
+        }
+        .cards{
+            flex: 0 0 5em;
+            height: 5em;
+            border-radius: 5px;
+            font-size: 2rem;
+            cursor: pointer;
+
+        }
+        .cards img{
+            object-fit: cover;
+            height: 100%;
+            width: 100%;
+            border-radius: 5px;
+            background-color: none;
+        }
+        @keyframes  spin {
+            from{translate: 0;}
+            to{translate: -100%;}  
+        }
+        h1{
+            text-align: center;
+            margin-top: 30px;
+            color: rgb(114, 114, 210);
+        }
+
+        
+.box{
+    width:250px;
+    height:150px;
+    background:#82d985;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+    border-radius:12px;
+    cursor:pointer;
+
+    
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+#div{
+    width: 100px;
+    height: 90px;
+    background-color: rgb(231, 145, 231);
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    font-size: 17px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+     
+}
+#div:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+    </style>
+</head>
+<body>
+    <h1>CAROUSEL</h1>
+    <div class="carousel">
+        <div class="group">
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+        </div>
+        <div class="group">
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="../2flo.jpg" alt="">
+            </div>
+        </div>
+    </div>
+<!-- <div class="box">Hover Me</div><hr><br><hr>
+<div id="div">Click Me</div> -->
+<script>
+    // for(var i = 0; i<11; i++){
+    //     console.log(2*i);
+    //     console.log("--");
+    // }
+    // mode = "dark"
+    // let age = 25;
+    // if(age>=18){
+    //     console.log("vote");
+        
+    // }else{
+    //     console.log("not vote");
+    // }
+    // let color;
+    // let mode = "dark";
+    // if(mode==="dark"){
+    //     color = "green";
+    // }else if(mode==="bright"){
+    //     color = "pink"
+    // }else{
+    //     color = "nothing";
+    // }
+    // console.log(color);
+    // console.log(mode);
+// let age  = 16;
+//     if (age<18){
+//         console.log("junior"); 
+//     }else if(age>60){
+//         console.log("senior");
+//     }else{
+//         console.log("middle");
+//     }
+    // let age = 25;
+    // let result = age>=90? "adult": "not adult";
+    // console.log(result);
+    // let num = prompt("enter a number");
+    // if(num%5===0){
+    //     console.log(num,"in multiply of 5");  
+    // }else{
+    //     console.log(num,"is not multiply of 5");
+    // }
+    // let score = prompt("enter your score(0-100)");
+    // let grade;
+    // if(score>=90&&score<=100){
+    //     grade = "A";
+    // }else if(score>=70 && score<=89){
+    //     grade = "B";
+    // }else if(score>=44 && score<=50){
+    //     grade = "F";
+    // }
+    // console.log(grade);
+    // for(let i = 1; i<=5;i++){
+    //     console.log("anushka");
+        
+    // }
+    // let sum = 0;
+    // for (let i = 1; i<=5; i++){
+    //     sum = sum%2;
+    // }
+    // console.log("sum=",sum);
+// for(i = 1; i<=100; i++){
+//     if(i % 2 == 0){
+//         console.log(i + " is even");
+//     }else{
+//         console.log(i + " is odd");
+//     }
+// }
+// let i = 2016;
+//     if((i % 4 ===0 && i % 100!== 0) || (i % 400=== 0)){
+//         console.log( i + " is a leap year");    
+//     }else{
+//         console.log(i + " is not a leap year");
+//     }
+// let score = prompt("Enter a number");
+// let grade;
+//  if(score>=80&&score<=100){
+//     grade = "A";
+//  }else if(score>=70 && score<=80){
+//     grade = "B";
+//  }else if(score>=50 && score<=70){
+//     grade = "C";
+//  }else if(score >=30 && score<=50){
+//     grade = "D";
+//  }else if(score<=0){
+//     grade = "F";
+//  }else{
+//     grade = "not define "
+//  }
+//  console.log(grade);
+// for(var i = 0; i<10; i++){
+//         console.log(i);
+//         // console.log("--");
+// }
+//     for(var i = 10; i>0; i--){
+//         console.log(i);
+//         // console.log("--");
+//     } 
+//for in loop//
+// for(let key in obj var){
+//     //do some work
+// }
+
+
+// for(let i = 1; i <= 4; i++){
+//     let pattern = "";
+//     for(j = 1; j <= i; j++){
+//         pattern += j;
+//     }
+//     console.log(pattern);
+// }
+
+
+
+//print the number//
+// for(let i = 1; i<=5; i++){
+//     let pattern = "";
+//     for(let j = 1; j<=5; j++){
+//         pattern += "*";
+//     }
+//     console.log(pattern);
+// }
+// let x = 5;
+// console.log(x++);
+// console.log(x);//6
+//  let a = 5;
+// let b = a++ + 10;
+// console.log(a, b);
+// let a = 2;
+// let b = 3;
+// let c = ++a + b++;
+// console.log(a, b, c);
+// let a = 7;
+// let b = a--;
+// console.log(a, b);
+// let a = 10;
+// let b = 20;
+// let c = a++ + --b + ++a;
+// console.log(a, b, c);
+// let x = 5;
+// let y = x++ * 2;
+// console.log(x, y);
+// let a = 8;
+// console.log(a--);
+// console.log(a)
+// let x = 2;
+// let y = x++ + 5;
+// console.log(x, y);
+// let a = 6;
+// let b = 3;
+// let c = a-- + ++b;
+// console.log(a, b, c);
+// let a = 4;
+// let b = 5;
+// let c = ++a + --b;
+// console.log(a, b, c);
+
+
+// represent a text//
+// let obj = {
+//     item : "pen",
+//     price : 10
+// }
+// let output = 'the cost of ${obj.item} is ${obj.pri}'
+// console.log(obj);
+
+
+
+// let rows = 5;
+// for(let i = 1; i<=rows; i++){
+//     let spaces = " ".repeat(rows-i);
+//     let stars = "* ".repeat(i);
+//     console.log(spaces + stars);
+// }
+
+
+
+// let a =  10;
+// let b = ++a+5;
+// let c = b++;
+// console.log(a,b,c);
+
+
+//push: add to end//
+// let fruits = ['apple','grapes','bnana','papaya'];
+//  let fruit = fruits.pop();//end se return hoga 
+// console.log(fruits);
+
+// //toString --> //
+// let fr = ['apple','grapes','bnana','papaya'];
+// let frt = ['kya hai','pagal','gyan','adhi'];
+// let faaa = fr.concat(frt);
+// console.log(faaa);
+
+//unshift--> add element to start//
+// let names = ["papa","mummy"];
+// let val = names.shift();
+// console.log(names);
+
+
+
+
+// let fruit = ['apple','grapes','banana','papaya','peach'];
+// console.log(fruit[0]);
+// console.log(fruit[4]);
+// console.log( fruit.length);
+// fruit.push('mango')
+// console.log(fruit);
+// fruit.pop();
+// console.log(fruit);
+// fruit.unshift('anu');
+// console.log(fruit);
+// fruit.shift('anu');
+// console.log(fruit);
+// fruit.reverse();
+// console.log(fruit);
+
+// //ascending order//
+// no = [10,30,20,50,40]
+// no.sort((a, b) => a - b);
+// console.log(no);
+// //descending order//
+// no.sort((a,b)=>b-a)
+// console.log(no);
+
+
+// 1. Use splice to remove elements.
+// 2. Use splice to insert elements.
+// 3. Use slice to copy array.
+ let arr = [10,30,20,50,40];
+ arr.splice(1,3);
+ console.log(arr);
+ //insert element by replacing//
+ arr.splice(2,1,100);
+ console.log(arr);
+ //find  the index of an element //
+ let arr1 = [10,30,20,50,40];
+ console.log(arr1.indexOf(20));
+ //check if an array contains a value//
+ let arr2 = [10,30,20,50,40];
+ console.log(arr2.includes(30));
+ //join array elements with//
+ let language = ["HTML","CSS","JAVASCRIPT"];
+ console.log(language.join("-"));
+
+ //merge two array using the spread operator(...)//
+ let a = [1,2,3,4,5];
+ let b = [6,7,8,9,10];
+ let c = [...a,...b];
+ console.log(c);
+
+
+ //copy an array using the spread operator//---->this creates a shallow copy of the array.
+ let arr3 = [60,30,20,10];
+ let copy = [...arr3];
+ console.log(copy);
+ //find the maximum value using math.max()//
+console.log(Math.min(...arr3));
+
+
+let a1 = 10;
+let b1 = 20;
+ [a1,b1] = [b1,a1];// ES6 destructuring
+console.log(a1,b1);
+
+let arr4 = [10,20,30,40,50];
+arr4([n]);
+for(let i = arr4.length; i>= 3; i++){
+    console.log(arr4[i]);
+}
+
+</script>
+</body>
+</html>

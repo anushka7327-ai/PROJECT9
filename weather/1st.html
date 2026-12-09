@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css"/>
+</head>
+<body>
+    <div class=" box owl-carousel owl-theme">
+    <div class="item">1
+        <img src="../2flo.jpg" alt="">
+    </div>
+    <div class="item">2
+        <img src="../2flo.jpg" alt="">
+    </div>
+    <div class="item">3
+        <img src="../2flo.jpg" alt="">
+    </div>
+    <div class="item">4
+        <img src="../2flo.jpg" alt="">
+    </div>
+    <div class="item">5
+        <img src="../2flo.jpg" alt="">
+    </div>
+    <div class="item">6
+        <img src="../2flo.jpg" alt="">
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+</body>
+</html>
+<script>
+    $('.owl-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:true,
+    autoplay:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:3
+        },
+        1000:{
+            items:5
+        }
+    }
+})
+</script>
